@@ -1,0 +1,18 @@
+[Name:"Slime"
+Gender:"Male"
+Level:"5"
+Eye:"255, 0, 0"
+Skin:"0, 255, 255"
+Hair:"0, 255, 0"
+DiceSides: "1, 2, 1, 2, 3, 4"
+DiceValues: "2, 3, 3, 2, 4, 1"
+]
+[Name:"Slome"
+Gender:"Female"
+Level:"2"
+Eye:"0, 255, 255"
+Skin:"230, 80, 200"
+Hair:"130, 180, 100"
+DiceSides: "1, 2, 1, 2, 3, 4"
+DiceValues: "2, 3, 3, 2, 4, 1"
+]
