@@ -12,7 +12,7 @@ DiceExtra: "1, 1, 1, 1, 1, 1"
 ]
 [Name:"Mint"
 Gender: "Female"
-Sprite:"slime.png"
+Sprite:"image3.png"
 Element:"Fire"
 Eye:"209, 64, 110"
 Skin:"255, 255, 255"
