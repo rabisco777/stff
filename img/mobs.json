@@ -5,6 +5,9 @@ Sprite:"slime.png"
 Biome: "1"
 Type: "1"
 ]
+[Name:"Cattiva"
+Sprite:"cattiva.png"
+]
 [Name:"DireWolf"
 Sprite:"image4.png"
 ]
