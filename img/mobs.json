@@ -7,6 +7,12 @@ Type: "1"
 ]
 [Name:"Cattiva"
 Sprite:"cattiva.png"
+Eye:"0, 185, 255"
+Skin:"255, 255, 168"
+Hair:"255, 180, 178"
+]
+[Name:"Cattiva"
+Sprite:"cattiva.png"
 ]
 [Name:"DireWolf"
 Sprite:"image4.png"
