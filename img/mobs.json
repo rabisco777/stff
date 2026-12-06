@@ -11,6 +11,8 @@ Sprite:"cattiva2.png"
 Eye:"0, 185, 255"
 Skin:"255, 255, 168"
 Hair:"255, 180, 178"
+DiceSides: "1, 6, 1, 6, 6, 1"
+DiceValues: "1, 0, 2, 0, 0, 1"
 ]
 [Name:"Cattiva"
 Sprite:"cattiva2.png"
