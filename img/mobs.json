@@ -45,6 +45,7 @@ DiceValues: "1, 2, 2, 2, 0, 1"
 ]
 [Name:"Elf"
 Sprite:"elf.png"
+Skin:"249, 211, 200"
 ]
 [Name:"DireCat"
 Sprite:"DireCat.png"
