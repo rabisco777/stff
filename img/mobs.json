@@ -1,5 +1,6 @@
 //Elements = 1fire, 2water, 3earth, 4wind, 5dark, 6light
 //Type - 1normal, 2unique, 3boss
+//DiceSide: 1Attack, 2Defence, 3Heal, 4Mana, 5Reroll and 6Blank
 [Name:"Slime"
 Sprite:"slime.png"
 Biome: "1"
