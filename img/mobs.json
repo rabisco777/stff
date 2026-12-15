@@ -19,6 +19,7 @@ Element:"1"
 Eye:"222, 162, 49"
 Skin:"243, 249, 255"
 Hair:"71, 67, 92"
+DiceSides: "11, ???, ???, ???, ???, ???"
 ]
 [Name:"Sekhmet"
 Sprite:"sekhmet.png"
