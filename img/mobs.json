@@ -257,6 +257,7 @@ Biome: "1"
 Type: "2"
 ]
 [Name:"Gia"
+Gender: "Female"
 Sprite:"Gia.png"
 Element:"8"
 Eye:"117, 17, 46"
