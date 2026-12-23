@@ -14,6 +14,12 @@ DiceExtra: "1, 14/15, 14/15, 1, 1, 1"
 Biome: "1"
 Type: "2"
 ]
+[Name:"RatKin"
+Sprite:"Raclette.png"
+Genes:"RatKin"
+Biome: "1"
+Type: "1"
+]
 [Name:"Slime"
 Sprite:"slime.png"
 Genes:"Slime"
