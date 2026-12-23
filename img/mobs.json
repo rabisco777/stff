@@ -58,6 +58,7 @@ Hair:"251, 192, 58"
 ]
 [Name:"Rat"
 Sprite:"rat.png"
+Genes:"Rat"
 Eye:"255, 0, 0"
 Skin:"227, 155, 155"
 Hair:"99, 99, 99"
@@ -87,6 +88,7 @@ Skin:"255, 255, 255"
 Hair:"160, 194, 220"
 ]
 [Name:"Elf"
+Genes:"Elf"
 Sprite:"elf.png"
 Skin:"249, 211, 200"
 ]
