@@ -33,4 +33,8 @@
 [Name:"Amai" Gender:"Female" Sprite:"gardy.png" Genes:"Gardevoir" Element:"5" Eye:"#6DC5FF" Skin:"#DB9B78" Hair:"#E588E4" DiceSides:"3,7,3,7,3,7" DiceValues:"5,3,3,2,2,2" DiceExtra:"1,1,2,2,1,1" Biome:"1" Type:"2"]
 [Name:"Alistair" Gender:"Male" Sprite:"Unicorn.png" Genes:"Unicorn" Element:"6" Eye:"#38DCE9" Skin:"#CDC4FF" Hair:"#E8C0D8" DiceSides:"3,3,3,3,3,3" DiceExtra:"1,1,1,1,1,1" Biome:"1" Type:"2"]
 [Name:"Gia" Gender:"Female" Sprite:"Gia.png" Genes:"RatFolk" Element:"8" Eye:"#75112E" Skin:"#AF8258" Hair:"#493B2E" DiceSides:"1,8,2,14,4,2" DiceExtra:"4,1,2,1,1,1" Biome:"1" Type:"2"]
+//Digimon
+[Name:"Gatomon" Sprite:"Gatomon.png" Element:"6" Genes:"Gatomon" Eye:"#44A0D6" Skin:"#FFFFFF" Hair:"#D9CE4B" DiceSides:"1,,,,," DiceExtra:"2/15,1,1,1,1,1" Biome:"10"]
+[Name:"Black Gatomon" Sprite:"Gatomon.png" Element:"5" Genes:"Black Gatomon" Eye:"#FFCE3D" Skin:"#514A4F" Hair:"#867EB2" DiceSides:"1,,,,," DiceExtra:"3/15,1,1,1,1,1" Biome:"11"]
+[Name:"Angewomon" Sprite:"Angewomon.png" Element:"6" Genes:"Angewomon" Eye:"#817373" Skin:"#EEDBCF" Hair:"#E3EA69" DiceSides:"2,3,,,," DiceExtra:"2/4,2/4,1,1,1,1" Biome:"10"]
 ["Rat+Elf=RatFolk", "RatFolk+Elf=RatKin", "MistFox+CatFolk=MistCat", ]
