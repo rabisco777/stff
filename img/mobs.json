@@ -30,7 +30,6 @@
 [Name:"Rabisco" Gender:"Male" Sprite:"bisco.png" Genes:"MistCat" Element:"8" Eye:"#19C8D7" Skin:"#8E8B9A" Hair:"#4B555F" DiceSides:"2,3,1,4,1,6" DiceValues:"2,3,4,3,2,0" DiceExtra:"1,1,1,1,1,1" Biome:"1" Type:"2"]
 [Name:"Amai" Gender:"Female" Sprite:"gardy.png" Genes:"Gardevoir" Element:"5" Eye:"#6DC5FF" Skin:"#DB9B78" Hair:"#E588E4" DiceSides:"3,7,3,7,3,7" DiceValues:"5,3,3,2,2,2" DiceExtra:"1,1,2,2,1,1" Biome:"1" Type:"2"]
 [Name:"Alistair" Gender:"Male" Sprite:"Unicorn.png" Genes:"Unicorn" Element:"6" Eye:"#38DCE9" Skin:"#CDC4FF" Hair:"#E8C0D8" DiceSides:"3,3,3,3,3,3" DiceExtra:"1,1,1,1,1,1" Biome:"1" Type:"2"]
-[Name:"Gia" Gender:"Female" Sprite:"Gia.png" Genes:"RatFolk" Element:"8" Eye:"#75112E" Skin:"#AF8258" Hair:"#493B2E" DiceSides:"1,8,2,14,4,2" DiceExtra:"4,1,2,1,1,1" Biome:"1" Type:"2"]
 //Digimon
 [Name:"Gatomon" Sprite:"Gatomon.png" Element:"6" Genes:"Gatomon" Eye:"#44A0D6" Skin:"#FFFFFF" Hair:"#D9CE4B" DiceSides:"1,,,,," DiceExtra:"2/15,1,1,1,1,1" Biome:"10"]
 [Name:"Black Gatomon" Sprite:"Gatomon.png" Element:"5" Genes:"Black Gatomon" Eye:"#FFCE3D" Skin:"#514A4F" Hair:"#867EB2" DiceSides:"1,,,,," DiceExtra:"3/15,1,1,1,1,1" Biome:"11"]
@@ -39,3 +38,4 @@
 //Unique
 [Name:"Noodles" Gender:"Female" Sprite:"gardy.png" Element:"8" Genes:"Gardevoir" Eye:"#E36FF7" Skin:"#FFFFFF" Hair:"#FFE800" DiceSides:"1,6,15,1,," DiceValues:",,,3,," DiceExtra:"13/14,1,2,5,1,1" Type:"2"]
 [Name:"Keiko" Gender:"Female" Sprite:"elf.png" Element:"8" Genes:"Elf" Eye:"#E36FF7" Skin:"#ECC6AA" Hair:"#F7AA26" DiceSides:"1,6,4,1,," DiceValues:",,,3,," DiceExtra:"13/14,1,13/15,5,1,1" Type:"2"]
+[Name:"Gia" Gender:"Female" Sprite:"Gia.png" Element:"8" Genes:"RatFolk" Eye:"#70112E" Skin:"#AF8258" Hair:"#493B2E" DiceSides:"1,,2,14,4,2" DiceValues:",,3,,," DiceExtra:"4/11,1,2/11,11,1,11" Type:"2"]
