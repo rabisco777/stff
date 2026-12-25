@@ -8,7 +8,7 @@
 [Name:"RatKin" Sprite:"Raclette.png" Genes:"RatKin" DiceSides:",1,1,6,6,6" DiceExtra:"1,1,15,1,1,1" Biome:"1"]
 [Name:"DireCat" Sprite:"DireCat.png" Genes:"DireCat" Eye:"#FFF700" Skin:"#C69A5D" Hair:"#7E5C35" DiceSides:"1,9,1,6,6,6" DiceExtra:"1,1,15,1,1,1" Biome:"2"]
 [Name:"CatFolk" Sprite:"image1.png" Genes:"CatFolk" DiceSides:"1,1,,6,6,6" DiceExtra:"15,1,1,1,1,1" Biome:"1,2"]
-[Name:"MistFox" Sprite:"MistFox.png" Element:"9" Genes:"MistFox" Eye:"#B92D2D" Hair:"#FFFFFF" DiceSides:"8,8,1,4,6,4" DiceExtra:"14,8/10,1,1,1,10" Biome:"1,2,12"]
+[Name:"MistFox" Sprite:"MistFox.png" Element:"9" Genes:"MistFox" Eye:"#B92D2D" Skin:"#FFFFFF" Hair:"#FFFFFF" DiceSides:"8,8,1,4,6,4" DiceExtra:"14,8/10,1,1,1,10" Biome:"1,2,12"]
 [Name:"MistCat" Sprite:"bisco.png" Genes:"MistCat" DiceSides:",8,1,6,6,6" DiceExtra:"1,1,1,1,1,1" Biome:"2"]
 [Name:"Elf" Sprite:"elf.png" Genes:"Elf" Skin:"#F9D3C8" DiceSides:"1,3,3,6,6,6" DiceExtra:"1,1,1,1,1,1" Biome:"2"]
 [Name:"Charcoracal" Sprite:"Charcoracal.png" Element:"1" Genes:"Charcoracal" Eye:"#BA630B" Skin:"#3D4045" Hair:"#D79D64" DiceSides:"1,1,13,13,6,6" DiceExtra:"3,15,1,1,1,1" Biome:"3"]
@@ -30,7 +30,7 @@
 [Name:"Relaxaurus Lux" Sprite:"Relaxaurus.png" Element:"8" Genes:"Relaxaurus" Eye:"#000000" Skin:"#FFFFD2" Hair:"#FBC03A" DiceSides:"1,1,6,6,6,6" DiceExtra:"2/7/9/13,1,1,1,1,1" Biome:"1,9"]
 
 //Pokemon
-[Name:"Gardevoir" Sprite:"gardy.png" Genes:"Gardevoir" Eye:"#D56771/#FF8443" Skin:"#FFFFFF" Hair:"#A1D19C/#A0C2DC" DiceSides:"3,1,7,6,6,6" DiceExtra:"1,1,1,1,1,1" Biome:"2,12"]
+[Name:"Gardevoir" Sprite:"gardy.png" Element:"9" Genes:"Gardevoir" Eye:"#D56771/#FF8443" Skin:"#FFFFFF" Hair:"#A1D19C/#A0C2DC" DiceSides:"3,1,7,6,6,6" DiceExtra:"1,1,1,1,1,1" Biome:"2,12"]
 
 //Unique
 [Name:"Rabisco" Gender:"Male" Sprite:"bisco.png" Element:"8" Genes:"MistCat" Eye:"#19C8D7" Skin:"#8E8B9A" Hair:"#4B555F" DiceSides:"1,7,4,6,6,6" DiceExtra:"15,15,15,1,1,1" Biome:"1" Type:"2"]
