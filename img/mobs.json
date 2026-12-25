@@ -24,9 +24,7 @@
 [Name:"Novia" Gender:"Female" Sprite:"gardy.png" Genes:"Gardevoir" Element:"2" Eye:"#CC854D" Skin:"#FFFFFF" Hair:"#62AEB7" DiceSides:"3,4,3,4,3,4" DiceValues:"5,3,3,2,2,2" DiceExtra:"1,1,2,1,1,1" Biome:"1" Type:"2"]
 [Name:"Mint" Gender:"Female" Sprite:"gardy.png" Genes:"Gardevoir" Element:"1" Eye:"#D1406E" Skin:"#FFFFFF" Hair:"#BBCAA0" DiceSides:"1,2,3,3,1,1" DiceValues:"5,3,3,2,1,2" DiceExtra:"1,1,1,1,1,1" Biome:"1" Type:"2"]
 [Name:"Lavy" Gender:"Female" Sprite:"gardy.png" Genes:"Gardevoir" Element:"6" Eye:"#F9A078" Skin:"#FFFFFF" Hair:"#E3CAFF" DiceSides:"1,1,3,2,3,3" DiceValues:"5,3,3,2,1,2" DiceExtra:"1,1,1,1,1,1" Biome:"1" Type:"2"]
-[Name:"Noodles" Gender:"Female" Sprite:"gardy.png" Genes:"Gardevoir" Element:"8" Eye:"#9B39AC" Skin:"#FFFFFF" Hair:"#E9B856" DiceSides:"1,6,1,6,1,6" DiceValues:"2,0,4,0,2,0" DiceExtra:"1,1,1,1,1,1" Biome:"1" Type:"2"]
 [Name:"Peony" Sprite:"Unicorn.png" Genes:"Unicorn" Element:"3" Eye:"#7DE3E0" Skin:"#F2F7F4" Hair:"#A0CB9F" DiceSides:"3,3,3,3,3,3" DiceExtra:"1,1,1,1,1,1" Biome:"1" Type:"2"]
-[Name:"Keiko" Gender:"Female" Sprite:"elf.png" Genes:"Elf" Element:"8" Eye:"#9B39AC" Skin:"#CA9F86" Hair:"#E9B856" DiceSides:"1,6,1,6,1,6" DiceValues:"2,0,4,0,2,0" DiceExtra:"1,1,1,1,1,1" Biome:"1" Type:"2"]
 [Name:"Chibisco" Gender:"Male" Sprite:"image1.png" Genes:"CatFolk" Element:"8" Eye:"#19C8D7" Skin:"#4B555F" Hair:"#8E8B9A" DiceSides:"2,3,1,4,1,6" DiceValues:"2,3,4,3,2,0" DiceExtra:"1,1,1,1,1,1" Biome:"1" Type:"2"]
 [Name:"Snow Chibisco" Gender:"Male" Sprite:"image1.png" Genes:"CatFolk" Element:"7" Eye:"#19C8D7" Skin:"#FFFFFF" Hair:"#9F9F9F" DiceSides:"2,3,1,4,1,6" DiceValues:"2,3,4,3,2,0" DiceExtra:"1,1,1,1,1,1" Biome:"1" Type:"2"]
 [Name:"Rabisco" Gender:"Male" Sprite:"bisco.png" Genes:"MistCat" Element:"8" Eye:"#19C8D7" Skin:"#8E8B9A" Hair:"#4B555F" DiceSides:"2,3,1,4,1,6" DiceValues:"2,3,4,3,2,0" DiceExtra:"1,1,1,1,1,1" Biome:"1" Type:"2"]
@@ -38,3 +36,6 @@
 [Name:"Black Gatomon" Sprite:"Gatomon.png" Element:"5" Genes:"Black Gatomon" Eye:"#FFCE3D" Skin:"#514A4F" Hair:"#867EB2" DiceSides:"1,,,,," DiceExtra:"3/15,1,1,1,1,1" Biome:"11"]
 [Name:"Angewomon" Sprite:"Angewomon.png" Element:"6" Genes:"Angewomon" Eye:"#817373" Skin:"#EEDBCF" Hair:"#E3EA69" DiceSides:"2,3,,,," DiceExtra:"2/4,2/4,1,1,1,1" Biome:"10"]
 ["Rat+Elf=RatFolk", "RatFolk+Elf=RatKin", "MistFox+CatFolk=MistCat", ]
+//Unique
+[Name:"Noodles" Gender:"Female" Sprite:"gardy.png" Element:"8" Genes:"Gardevoir" Eye:"#E36FF7" Skin:"#FFFFFF" Hair:"#FFE800" DiceSides:"1,6,15,1,," DiceValues:",,,3,," DiceExtra:"13/14,1,2,5,1,1" Type:"2"]
+[Name:"Keiko" Gender:"Female" Sprite:"elf.png" Element:"8" Genes:"Elf" Eye:"#E36FF7" Skin:"#ECC6AA" Hair:"#F7AA26" DiceSides:"1,6,4,1,," DiceValues:",,,3,," DiceExtra:"13/14,1,13/15,5,1,1" Type:"2"]
