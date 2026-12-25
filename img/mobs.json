@@ -30,6 +30,7 @@
 [Name:"Alistair" Gender:"Male" Sprite:"Unicorn.png" Genes:"Unicorn" Element:"6" Eye:"#38DCE9" Skin:"#CDC4FF" Hair:"#E8C0D8" DiceSides:"3,3,3,3,3,3" DiceExtra:"1,1,1,1,1,1" Biome:"1" Type:"2"]
 //Originals
 [Name:"Vinca" Sprite:"Vinca.png" Element:"10" Genes:"Vinca" Eye:"#E45EA5" Skin:"#1B6F43" Hair:"#7DDD5A" DiceSides:"3,2,3,2,," DiceExtra:"14,4,1,1,1,1" Biome:"1,2"]
+[Name:"Slime" Sprite:"slime.png" Genes:"Slime,Evolt" Eye:"#FFFFFF" Skin:"#61086D" Hair:"#000000" DiceSides:"1,6,6,6,6,6" DiceExtra:"2/13/14/15,1,1,1,1,1"]
 
 //Digimon
 [Name:"Gatomon" Sprite:"Gatomon.png" Element:"6" Genes:"Gatomon" Eye:"#44A0D6" Skin:"#FFFFFF" Hair:"#D9CE4B" DiceSides:"1,,,,," DiceExtra:"2/15,1,1,1,1,1" Biome:"10"]
