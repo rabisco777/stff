@@ -41,5 +41,6 @@
 [Name:"Alistair" Sprite:"Unicorn.png" Element:"6" Genes:"Unicorn" Eye:"#38DCE9" Skin:"#CDC4FF" Hair:"#E8C0D8" DiceSides:"3,3,6,2,6,3" DiceExtra:"2,4,1,1,1,6" Biome:"1" Type:"2"]
 [Name:"Gia" Gender:"Female" Sprite:"Gia.png" Element:"8" Genes:"RatFolk" Eye:"#70112E" Skin:"#AF8258" Hair:"#493B2E" DiceSides:"1,6,2,14,4,6" DiceValues:",,3,,," DiceExtra:"4/11,1,2/11,11,1,1" Type:"2"]
 [Name:"Amai" Gender:"Female" Sprite:"Raclette.png" Element:"9" Genes:"CatKin" Eye:"#6DC5FF" Skin:"#DB9B78" Hair:"#E588E4" DiceSides:"3,7,7,6,6,6" DiceExtra:"14,11,2/11,1,1,1" Biome:"1" Type:"2"]
+[Name:"Goku" Gender:"Male" Sprite:"Goku.png" Element:"3" Genes:"Saiyan" Eye:"#050505" Skin:"#E4A995" Hair:"#1A1A1A" Passive:"vampiric" EvoSprite:"GokuSSJ.png" EvoEye:"#60FBAB" EvoHair:"#FFCE47" DiceSides:"1,1,1,6,6,6" DiceExtra:"14/15,2/14,14,1,1,1" Type:"2"]
 
 ["Rat+Evolt=RatFolk", "RatFolk+Evolt=RatKin", "MistFox+CatFolk=MistCat", "DireCat+Evolt=CatFolk", "CatFolk+Evolt=CatKin",]
